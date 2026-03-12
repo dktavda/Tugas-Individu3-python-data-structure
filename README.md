@@ -57,5 +57,6 @@ Berdasarkan praktikum struktur data ini, dapat disimpulkan bahwa:
 ## Video Presentasi & Demonstrasi
 Penjelasan lengkap mengenai proses koding, analisis setiap struktur data, dan hasil eksekusi program dapat dilihat melalui tautan video berikut:
 
-[**Tautan Video Demonstrasi di YouTube**]([https://youtu.be/YHI8dxgbL7w?si=F41rS6OBFpDbOnPY])
+[**Tautan Video Demonstrasi di YouTube**]
+([https://youtu.be/YHI8dxgbL7w?si=F41rS6OBFpDbOnPY])
 
